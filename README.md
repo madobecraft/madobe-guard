@@ -18,7 +18,7 @@ Madobe Guard（画面共有ガード）は、会議で画面を共有してい�
   ガードを解くと元に戻します。もともとバナーを止めていたアプリには触りません。
 - ガードの間だけ、チャット・メールのウィンドウを最小化し、デスクトップのアイコンを隠します。
 - 対象のアプリ（このベータ版）：
-  通知のポップアップを止める … Slack、Teams、Outlook（従来版）、Chrome、Edge（ブラウザーのサイトの通知も止まります）
+  通知のポップアップを止める … Slack、Teams、Outlook（従来版）、Chrome、Edge（ブラウザーのサイトの通知も止まる作りですが、確認中です）
   ウィンドウを最小化する … Slack、Chatwork、LINE、Outlook、Thunderbird、Discord
   対象は、同じフォルダーの rules.json（bannerOffAppIds と hideWindowsOf）で決まっています。
   一覧は設定の中身で、すべてのアプリを入れて試したわけではありません。
